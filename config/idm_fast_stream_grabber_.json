@@ -1,0 +1,7 @@
+{
+  "package": "idm-fast-stream-grabber-pro",
+  "target": "Internet Download Manager (IDM) HLS/DASH Stream Grabber",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "0ce5dc"
+}
